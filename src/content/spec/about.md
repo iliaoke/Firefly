@@ -1,8 +1,8 @@
 ## 关于我
 
-你好，我是 **LiaoKe**（GitHub: [@iliaoke](https://github.com/iliaoke)），目前是 **HUTB**（湖南工商大学）在读大学生，坐标长沙，一位热爱跨领域技术探索的 **Curious Technologist**。
+你好，我是 **LiaoKe**（GitHub: [@iliaoke](https://github.com/iliaoke)），目前是 **HUTB**在读大学生，一位热爱跨领域技术探索的 **Curious Technologist**。
 
-平时喜欢折腾系统底层、网络架构、Serverless 服务、AI Agent 和各种实用小工具，也享受把折腾过程记录下来、给喜欢的开源项目提 PR 的成就感。
+平时喜欢折腾系统底层、网络架构、Serverless 服务、AI Agent 和各种实用小工具，也享受把折腾过程记录下来、给喜欢的开源项目提 PR 。
 
 ---
 
